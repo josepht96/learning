@@ -1,0 +1,1 @@
+oc delete pod -l app.kubernetes.io/name=metrics-server -n <namespace> --grace-period=0 --force
