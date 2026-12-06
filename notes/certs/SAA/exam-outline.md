@@ -26,12 +26,14 @@ This exam validates the ability to design solutions based on the AWS Well-Archit
 
 ## Domain Breakdown
 
-The exam content is divided into four domains. Each domain has been moved to a separate file:
+The exam content is divided into four domains:
 
-- [Domain 1: Design Secure Architectures (30%)](domain_1.md)
-- [Domain 2: Design Resilient Architectures (26%)](domain_2.md)
-- [Domain 3: Design High-Performing Architectures (24%)](domain_3.md)
-- [Domain 4: Design Cost-Optimized Architectures (20%)](domain_4.md)
+- Domain 1: Design Secure Architectures (30%)
+- Domain 2: Design Resilient Architectures (26%)
+- Domain 3: Design High-Performing Architectures (24%)
+- Domain 4: Design Cost-Optimized Architectures (20%)
+
+The official task statements for each domain, and the notes that cover them, are in [exam-domains.md](exam-domains.md). The notes themselves are organized by topic: start at [README.md](README.md).
 
 ---
 
