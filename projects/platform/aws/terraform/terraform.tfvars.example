@@ -1,0 +1,30 @@
+# AWS Configuration
+aws_region = "us-east-1"
+
+# Project Configuration
+project_name = "production-app"
+environment  = "production"
+
+# Network Configuration
+vpc_cidr           = "10.0.0.0/16"
+availability_zones = ["us-east-1a", "us-east-1b"]
+allowed_ssh_cidr   = ["YOUR_IP_ADDRESS/32"] # Update with your IP
+
+# ECS Service Configuration
+web_service_count     = 2
+web_service_min_count = 2
+web_service_max_count = 6
+
+api_service_count     = 2
+api_service_min_count = 2
+api_service_max_count = 6
+
+worker_service_count = 1
+
+# EC2 Configuration
+ec2_instance_type = "t3.medium"
+ec2_volume_size   = 30
+enable_ec2_eip    = false
+
+# Logging
+log_retention_days = 30
